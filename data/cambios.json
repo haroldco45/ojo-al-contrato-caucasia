@@ -1,5 +1,88 @@
 [
  {
+  "t": "2026-11-29T02:23:48.592Z",
+  "id": "CO1.PCCNTR.10228692",
+  "ref": "CPS-465-2026",
+  "objeto": "PRESTACION DE SERVICIOS LOGISTICOS PARA LA IMPLEMENTACION DE PROGRAMAS DE\nSANA CONVIVENCIA EN LA ZONA URBANA Y RURAL DEL MUNICIPIO DE CAUCASIA\nANTIOQUIA.",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "nuevo",
+  "despues": "221792000"
+ },
+ {
+  "t": "2026-11-29T02:23:48.592Z",
+  "id": "CO1.PCCNTR.10229756",
+  "ref": "CPS-464-2026",
+  "objeto": "FORTALECIMIENTO EN LA SECRETARÍA MOVILIDAD\nHUMANA COMO APOYO TÉCNICO A LA GESTIÓN EN\nACTIVIDADES ADMINISTRATIVAS PARA EL DESARROLLO DE\nLA SEGURIDAD DEL TRANSPOR",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "nuevo",
+  "despues": "3300000"
+ },
+ {
+  "t": "2026-11-29T02:23:48.592Z",
+  "id": "CO1.PCCNTR.10227082",
+  "ref": "CI-008-2026",
+  "objeto": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN DE PAVIMENTO EN CONCRETO RÍGIDO Y OBRAS DE URBANISMO EN DIFERENTES CALLES Y CARR",
+  "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
+  "tipo": "nuevo",
+  "despues": "120113717.51"
+ },
+ {
+  "t": "2026-11-29T02:23:48.592Z",
+  "id": "CO1.PCCNTR.10216735",
+  "ref": "CI-007-2026",
+  "objeto": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN Y ADECUACIÓN DE LA PLANTA FÍSICA DE LA INSTITUCIÓN EDUCATIVA MINAS SEDE LOS BAGR",
+  "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
+  "tipo": "nuevo",
+  "despues": "182762580"
+ },
+ {
+  "t": "2026-11-29T02:23:48.592Z",
+  "id": "CO1.PCCNTR.10227030",
+  "ref": "CI-015-2026",
+  "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN\nREPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA\nDE RECURSOS PARA LA EJECUCIÓN DE OBRA E\nINTERVENTORIA PARA EL MEJORAMIENT",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "nuevo",
+  "despues": "951100116"
+ },
+ {
+  "t": "2026-11-29T02:23:48.592Z",
+  "id": "CO1.PCCNTR.9755731",
+  "ref": "CPS-268-2026",
+  "objeto": "PRESTACION DE SERVICIOS DE APOYO A LA GESTIÓN\nADMINISTRATIVA Y TRIBUTARIA DEL INVENTARIO DE VALLAS Y\nAVISOS DE DELINEACIÓN Y DEL IMPUESTO DE ALUMBRADO\nPÚBLICO D",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "prorroga",
+  "antes": "0",
+  "despues": "20"
+ },
+ {
+  "t": "2026-11-29T02:23:48.592Z",
+  "id": "CO1.PCCNTR.9755731",
+  "ref": "CPS-268-2026",
+  "objeto": "PRESTACION DE SERVICIOS DE APOYO A LA GESTIÓN\nADMINISTRATIVA Y TRIBUTARIA DEL INVENTARIO DE VALLAS Y\nAVISOS DE DELINEACIÓN Y DEL IMPUESTO DE ALUMBRADO\nPÚBLICO D",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "estado",
+  "antes": "En ejecución",
+  "despues": "Modificado"
+ },
+ {
+  "t": "2026-11-29T02:23:48.592Z",
+  "id": "CO1.PCCNTR.9484200",
+  "ref": "CO1.PCCNTR.9484200",
+  "objeto": "5_9501_466 SUMINISTRO DE MATERIALES DE FORMACIÓN PROFESIONAL PARA LOS DIFERENTES PROGRAMAS DE LA ESPECIALIDAD AGROINDUSTRIA DEL COMPLEJO TECNOLÓGICO PARA LA GES",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "0",
+  "despues": "87230112.62"
+ },
+ {
+  "t": "2026-11-29T02:23:48.592Z",
+  "id": "CO1.PCCNTR.10127635",
+  "ref": "MC-PS-022-2026",
+  "objeto": "PRESTAR LOS SERVICIOS DE LOGÍSTICA PARA LA REALIZACIÓN DEL FESTIVAL DE LOS ANGELITOS: POR LA CULTURA; LA CREATIVIDAD Y LA SANA CONVIVENCIA; EN EL MUNICIPIO DE N",
+  "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
+  "tipo": "cerrado"
+ },
+ {
   "t": "2026-11-28T04:25:30.017Z",
   "id": "CO1.PCCNTR.10202297",
   "ref": "COP-007-2026",
@@ -2849,95 +2932,5 @@
   "tipo": "pago",
   "antes": "14392878",
   "despues": "28785756"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8878224",
-  "ref": "PSP-ANT-CTPGA-053-2026",
-  "objeto": "5_9501_23 Prestar servicios personales de carácter temporal para llevar a cabo actividades derivadas de los procesos agrícolas; pecuarios; avícolas; piscícola y",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "8559897",
-  "despues": "16089897"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8883388",
-  "ref": "PSP-ANT-CTPGA-057-2026",
-  "objeto": "5_9501_84 Prestar servicios de apoyo a la gestión administrativa del área de formación complementaria y poblaciones vulnerables en el centro de formación asigna",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "8680000",
-  "despues": "16480000"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8883851",
-  "ref": "PSP-ANT-CTPGA-058-2026",
-  "objeto": "5_9501_17 Prestar los servicios de conducción del BUS atendiendo los desplazamientos a territorios programados por la Coordinación Académica del Centro de Forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "11024447",
-  "despues": "21064447"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8879724",
-  "ref": "PSP-ANT-CTPGA-054-2026",
-  "objeto": "5_9501_22 PRESTAR SERVICIOS PERSONALES DE CARACTER TEMPORAL PARA LLEVAR A CABO ACTIVIDADES DERIVADAS DE LOS PROCESOS AGRÍCOLAS; PECUARIOS; AVÍCOLAS; ACUÍCOLAS; ",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "8579977",
-  "despues": "16109977"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8878292",
-  "ref": "PSP-ANT-CTPGA-051-2026",
-  "objeto": "5_9501_20 Prestar servicios profesionales; de ingeniería/arquitectura; brindando acompañamiento técnico y especializado en la formulación; estructuración; ejecu",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "23330736",
-  "despues": "44069168"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8879043",
-  "ref": "PSP-ANT-CTPGA-056-2026",
-  "objeto": "Prestar servicios personales para liderar la ejecución de las actividades relacionadas con los procesos de almacén e inventarios del Complejo Tecnológico para l",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "15677335",
-  "despues": "28219203"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8877787",
-  "ref": "PSP-ANT-CTPGA-052-2026",
-  "objeto": "5_9501_12 Prestar servicios tecnológicos para realizar las actividades de seguimiento; administración y mejora continua de los Sistemas de Gestión Ambiental (IS",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "14016753",
-  "despues": "26476089"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8865390",
-  "ref": "PSP-ANT-CTPGA-050-2026",
-  "objeto": "5_9501_11 Prestar los servicios profesionales para la implementación; mantenimiento; seguimiento y mejora del Sistema Integrado de Gestión y Autocontrol (SIGA);",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "21078473",
-  "despues": "39814893"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8865339",
-  "ref": "PSP-ANT-CTPGA-049-2026",
-  "objeto": "5_9501_01 PRESTAR LOS SERVICIOS PERSONALES PARA ASISTIR ADMINISTRATIVAMENTE LA ACTIVIDAD CONTRACTUAL Y APOYO A LA SUPERVISIÓN DE LOS CONTRATOS CELEBRADOS POR EL",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "17300600",
-  "despues": "36634600"
  }
 ]
