@@ -1,5 +1,289 @@
 [
  {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.10232575",
+  "ref": "MC-106-2026",
+  "objeto": "PRESTAR SERVICIOS PARA LA ORGANIZACIÓN DE CONTENIDOS CULTURALES; CÍRCULOS DE PALABRA; MEMORIA ORGANIZATIVA; RECONOCIMIENTO DE LIDERAZGOS Y APOYO ALIMENTARIO EN ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "nuevo",
+  "despues": "45400000"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.10232391",
+  "ref": "MC-105-2026",
+  "objeto": "PRESTAR SERVICIOS ESPECIALIZADOS DE MOVILIDAD DE DELEGACIONES; ALQUILER Y MONTAJE DE INFRAESTRUCTURA TEMPORAL Y APOYO OPERATIVO PARA UN ENCUENTRO ORGANIZATIVO D",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "nuevo",
+  "despues": "45700000"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.10232488",
+  "ref": "MC-104-2026",
+  "objeto": "PRESTAR SERVICIOS DE APOYO CULTURAL; PEDAGÓGICO; ALIMENTARIO Y OPERATIVO PARA EL III ENCUENTRO DEL DÍA DEL SABER INDÍGENA EN LA COMUNIDAD TIGRE 2; DESTINADO AL ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "nuevo",
+  "despues": "46900000"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.10230812",
+  "ref": "CPS-466-2026",
+  "objeto": "FORTALECIMIENTO DE LA SECRETARÍA DE INFRAESTRUCTURA EN\nEL APOYO A LA SUPERVISIÓN DE OBRAS DE MEJORAMIENTO DE\nVIVIENDA Y MEJORAMIENTO DEL ACCESO DE LA POBLACIÓN ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "nuevo",
+  "despues": "4083333"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.10012511",
+  "ref": "CO1.PCCNTR.10012511",
+  "objeto": "Prestar servicios profesionales para apoyar el proceso contable del Centro de \nFormación Complejo Tecnológico para la Gestión Agroempresarial; mediante la \nejec",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "0",
+  "despues": "4350000"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9946399",
+  "ref": "CPS-416-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARADESARROLLAR ACTIVIDADES RELACIONADAS CON LARECUPERACIÓN DE ZONAS VERDES MEDIANTE ACCIONES DEREVEGETALIZACIÓN; ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "prorroga",
+  "antes": "0",
+  "despues": "26"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9946399",
+  "ref": "CPS-416-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARADESARROLLAR ACTIVIDADES RELACIONADAS CON LARECUPERACIÓN DE ZONAS VERDES MEDIANTE ACCIONES DEREVEGETALIZACIÓN; ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "estado",
+  "antes": "En ejecución",
+  "despues": "Modificado"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9925885",
+  "ref": "CPS-413-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA\nDESARROLLAR ACTIVIDADES RELACIONADAS CON LA\nRECUPERACIÓN DE ZONAS VERDES MEDIANTE ACCIONES DE\nREVEGETALIZACIÓ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "prorroga",
+  "antes": "0",
+  "despues": "30"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9925885",
+  "ref": "CPS-413-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA\nDESARROLLAR ACTIVIDADES RELACIONADAS CON LA\nRECUPERACIÓN DE ZONAS VERDES MEDIANTE ACCIONES DE\nREVEGETALIZACIÓ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "estado",
+  "antes": "En ejecución",
+  "despues": "Modificado"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9926331",
+  "ref": "CPS-412-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA\nDESARROLLAR ACTIVIDADES RELACIONADAS CON LA\nRECUPERACIÓN DE ZONAS VERDES MEDIANTE ACCIONES DE\nREVEGETALIZACIÓ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "prorroga",
+  "antes": "0",
+  "despues": "30"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9926331",
+  "ref": "CPS-412-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA\nDESARROLLAR ACTIVIDADES RELACIONADAS CON LA\nRECUPERACIÓN DE ZONAS VERDES MEDIANTE ACCIONES DE\nREVEGETALIZACIÓ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "estado",
+  "antes": "En ejecución",
+  "despues": "Modificado"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9925853",
+  "ref": "CPS-410-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA\nDESARROLLAR ACTIVIDADES RELACIONADAS CON LA\nRECUPERACIÓN DE ZONAS VERDES MEDIANTE ACCIONES DE\nREVEGETALIZACIÓ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "prorroga",
+  "antes": "0",
+  "despues": "30"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9925853",
+  "ref": "CPS-410-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA\nDESARROLLAR ACTIVIDADES RELACIONADAS CON LA\nRECUPERACIÓN DE ZONAS VERDES MEDIANTE ACCIONES DE\nREVEGETALIZACIÓ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "estado",
+  "antes": "En ejecución",
+  "despues": "Modificado"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9925481",
+  "ref": "CPS-408-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA\nDESARROLLAR ACTIVIDADES RELACIONADAS CON LA\nRECUPERACIÓN DE ZONAS VERDES MEDIANTE ACCIONES DE\nREVEGETALIZACIÓ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "prorroga",
+  "antes": "0",
+  "despues": "30"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9925481",
+  "ref": "CPS-408-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN PARA\nDESARROLLAR ACTIVIDADES RELACIONADAS CON LA\nRECUPERACIÓN DE ZONAS VERDES MEDIANTE ACCIONES DE\nREVEGETALIZACIÓ",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "estado",
+  "antes": "En ejecución",
+  "despues": "Modificado"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9881810",
+  "ref": "CO1.PCCNTR.9881810",
+  "objeto": "5_9501_486 CONTRATAR EL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LA MAQUINARIA AGRÍCOLA DEL COMPLEJO TECNOLÓGICO PARA LA GESTIÓN AGROEMPRESARIAL",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "0",
+  "despues": "16998793"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9486760",
+  "ref": "CO1.PCCNTR.9486760",
+  "objeto": "5_9501_474 SUMINISTRO DE MATERIALES DE FORMACIÓN PROFESIONAL PARA LOS DIFERENTES PROGRAMAS DE LA ESPECIALIDAD ADMINISTRATIVA; FINANCIERA Y MERCADEO DEL COMPLEJO",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "0",
+  "despues": "119636220.7"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9030386",
+  "ref": "PSP-ANT-CTPGA-100-2026",
+  "objeto": "5_9501_13 Prestar servicios profesionales para la planificación; gestión y monitoreo de los servicios tecnológicos en el marco de las Tecnologías de la Informac",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "44204167",
+  "despues": "49508667"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.8909499",
+  "ref": "PSP-ANT-CTPGA-063-2026",
+  "objeto": "5_9501_40 PRESTACIÓN DE SERVICIOS DE APOYO COMO TALLERISTA PARA REALIZAR LAS ACTIVIDADES DEPORTIVAS Y/O CULTURALES A LOS GRUPOS DE SERVIDORES PÚBLICOS DE ACUERD",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "5000000",
+  "despues": "7500000"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.8949434",
+  "ref": "PSP-ANT-CTPGA-073-2026",
+  "objeto": "5_9501_14 Prestar servicios de apoyo a la gestión; orientados al desarrollo de actividades técnicas y de soporte en sitio; así como a la implementación y config",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "28146717",
+  "despues": "31482184"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.8949166",
+  "ref": "PSP-ANT-CTPGA-072-2026",
+  "objeto": "5_9501_15 Prestar servicios de apoyo a la gestión; orientados al desarrollo de actividades técnicas y de soporte en sitio; así como a la implementación y config",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "28146717",
+  "despues": "31482184"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.8883851",
+  "ref": "PSP-ANT-CTPGA-058-2026",
+  "objeto": "5_9501_17 Prestar los servicios de conducción del BUS atendiendo los desplazamientos a territorios programados por la Coordinación Académica del Centro de Forma",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "21064447",
+  "despues": "23574447"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.8878292",
+  "ref": "PSP-ANT-CTPGA-051-2026",
+  "objeto": "5_9501_20 Prestar servicios profesionales; de ingeniería/arquitectura; brindando acompañamiento técnico y especializado en la formulación; estructuración; ejecu",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "44069168",
+  "despues": "49253776"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.8879043",
+  "ref": "PSP-ANT-CTPGA-056-2026",
+  "objeto": "Prestar servicios personales para liderar la ejecución de las actividades relacionadas con los procesos de almacén e inventarios del Complejo Tecnológico para l",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "28219203",
+  "despues": "29786937"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.8877787",
+  "ref": "PSP-ANT-CTPGA-052-2026",
+  "objeto": "5_9501_12 Prestar servicios tecnológicos para realizar las actividades de seguimiento; administración y mejora continua de los Sistemas de Gestión Ambiental (IS",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "26476089",
+  "despues": "29590923"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.8865390",
+  "ref": "PSP-ANT-CTPGA-050-2026",
+  "objeto": "5_9501_11 Prestar los servicios profesionales para la implementación; mantenimiento; seguimiento y mejora del Sistema Integrado de Gestión y Autocontrol (SIGA);",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "39814893",
+  "despues": "44498998"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.8864473",
+  "ref": "PSP-ANT-CTPGA-048-2026",
+  "objeto": "Prestar servicios personales de asistencia técnica para organizar; custodiar y preservar el patrimonio documental de la entidad; garantizando el acceso y la con",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "22525000",
+  "despues": "25175000"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.8860982",
+  "ref": "PSP-ANT-CTPGA-004-2026",
+  "objeto": "5_9501_06 Prestación de servicios técnicos para apoyar todas las actividades administrativas relacionadas con Gastos de Viaje/Viáticos del Centro de Formación C",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "22050000",
+  "despues": "24650000"
+ },
+ {
+  "t": "2026-11-30T01:05:13.937Z",
+  "id": "CO1.PCCNTR.9416603",
+  "ref": "COP-001-2026",
+  "objeto": "CONSTRUCCIÓN DE PAVIMENTO EN CONCRETO RÍGIDO EN DIFERENTES CALLES Y CARRERAS DEL CENTRO POBLADO DE LA VEREDA CANDELIA; EN EL MUNICIPIO DE SAN MARTÍN; CESAR; CON",
+  "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
+  "tipo": "cerrado"
+ },
+ {
   "t": "2026-11-29T02:23:48.592Z",
   "id": "CO1.PCCNTR.10228692",
   "ref": "CPS-465-2026",
@@ -2642,295 +2926,5 @@
   "tipo": "pago",
   "antes": "0",
   "despues": "33952062"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8952987",
-  "ref": "PSP-ANT-CTPGA-075-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial en los programas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "38689559"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8976805",
-  "ref": "PSP-ANT-CTPGA-076-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de\nformación titulada y/o complementaria; en la modalidad presencial en los\nprogramas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "15002074",
-  "despues": "29214565"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8993939",
-  "ref": "PSP-ANT-CTPGA-081-2026",
-  "objeto": "Prestar servicios profesionales y/o de apoyo a la gestión; en la planeación y\nejecución de la formación; así como la evaluación de los resultados de\naprendizaje",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "14054574",
-  "despues": "28267065"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9006259",
-  "ref": "PSP-ANT-CTPGA-021-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial en los programas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "14054574",
-  "despues": "28267065"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9005998",
-  "ref": "PSP-ANT-CTPGA-013-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial en los programas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "14054574",
-  "despues": "28267065"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9001179",
-  "ref": "PSP-ANT-CTPGA-087-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial en los programas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "33952062"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8995480",
-  "ref": "PSP-ANT-CTPGA-084-2026",
-  "objeto": "Prestar servicios profesionales y/o de apoyo a la gestión; en la planeación y\nejecución de la formación; así como la evaluación de los resultados de\naprendizaje",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "14054574",
-  "despues": "28267065"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9005759",
-  "ref": "PSP-ANT-CTPGA-025-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial en los programas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "9317077",
-  "despues": "23529568"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9003720",
-  "ref": "PSP-ANT-CTPGA-092-2026",
-  "objeto": "Prestación de servicios personales de carácter temporal como instructor formación titulada y/o complementaria; en la modalidad presencial y/o virtual de la red ",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "33952062"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9000905",
-  "ref": "PSP-ANT-CTPGA-032-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de\nformación titulada y/o complementaria; en la modalidad presencial en los\nprogramas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "33952062"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9014371",
-  "ref": "CPS-011-2026",
-  "objeto": "PRESTACION SERVICIOS PARA CONTRIBUIR AL FORTALECIMIENTO INSTITUCIONAL MEDIANTE EL DESARROLLO DE UNA ESTRATEGIA DE COMUNICACIONES; LA CUAL PERMITA DIVULGAR ACTIV",
-  "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
-  "tipo": "pago",
-  "antes": "16369500",
-  "despues": "25669500"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8952133",
-  "ref": "PSP-ANT-CTPGA-074-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial en los programas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "38689559"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8949904",
-  "ref": "PSP-ANT-CTPGA-046-2026",
-  "objeto": "Prestación de servicios personales de carácter temporal como instructor de\nformación titulada y/o complementaria; en la modalidad presencial y/o\nvirtual de la r",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "29214565"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8950462",
-  "ref": "PSP-ANT-CTPGA-047-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de\nformación titulada y/o complementaria; en la modalidad presencial en los\nprogramas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "33952062"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8928372",
-  "ref": "PSP-ANT-CTPGA-067-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de\nformación titulada y/o complementaria; en la modalidad presencial en los\nprogramas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "33952062"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8951271",
-  "ref": "PSP-ANT-CTPGA-031-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de\nformación titulada y/o complementaria; en la modalidad presencial en los\nprogramas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "29210565"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8948070",
-  "ref": "PSP-ANT-CTPGA-071-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de\nformación titulada y/o complementaria; en la modalidad presencial y/o\nvirtual en los progra",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "38689559"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8950699",
-  "ref": "PSP-ANT-CTPGA-042-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial en los programas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "29214565"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8909499",
-  "ref": "PSP-ANT-CTPGA-063-2026",
-  "objeto": "5_9501_40 PRESTACIÓN DE SERVICIOS DE APOYO COMO TALLERISTA PARA REALIZAR LAS ACTIVIDADES DEPORTIVAS Y/O CULTURALES A LOS GRUPOS DE SERVIDORES PÚBLICOS DE ACUERD",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "2500000",
-  "despues": "5000000"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8982913",
-  "ref": "CPS-008-2026",
-  "objeto": "PRESTAR LOS SERVICIOS PERSONALES DE FORMA AUTONOMA E INDEPENDIENTE COMO APOYO A LA GESTIÓN EN LAS TAREAS OPERATIVAS DE ASEO Y SERVICIOS GENERALES EN LAS INSTALA",
-  "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
-  "tipo": "pago",
-  "antes": "9960000",
-  "despues": "11760000"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8932381",
-  "ref": "PSP-ANT-CTPGA-038-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de\nformación titulada y/o complementaria; en la modalidad presencial en los\nprogramas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "33952062"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8933885",
-  "ref": "PSP-ANT-CTPGA-039-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial en los programas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "33952062"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8929744",
-  "ref": "PSP-ANT-CTPGA-068-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial y/o virtual en los progra",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "38689559"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8949434",
-  "ref": "PSP-ANT-CTPGA-073-2026",
-  "objeto": "5_9501_14 Prestar servicios de apoyo a la gestión; orientados al desarrollo de actividades técnicas y de soporte en sitio; así como a la implementación y config",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "14804849",
-  "despues": "28146717"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8934899",
-  "ref": "PSP-ANT-CTPGA-040-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de\nformación titulada y/o complementaria; en la modalidad presencial en los\nprogramas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "29214565"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8930869",
-  "ref": "PSP-ANT-CTPGA-069-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial en los programas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "29214565"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8949166",
-  "ref": "PSP-ANT-CTPGA-072-2026",
-  "objeto": "5_9501_15 Prestar servicios de apoyo a la gestión; orientados al desarrollo de actividades técnicas y de soporte en sitio; así como a la implementación y config",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "14804849",
-  "despues": "28146717"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8939301",
-  "ref": "CPS-007-2026",
-  "objeto": "PRESTACION DE SERVICIOS PROFESIONALES PARA BRINDAR ACOMPAÑAMIENTO EN LA GESTIÓN ADMINISTRATIVA Y EN LOS PROCESOS CONTRACTUALES A CARGO DE LA RPG BC",
-  "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
-  "tipo": "pago",
-  "antes": "30434000",
-  "despues": "46934000"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.8910369",
-  "ref": "PSP-ANT-CTPGA-065-2026",
-  "objeto": "5_9501_21 Prestar servicios personales de carácter temporal como profesional para apoyar el monitoreo de los programas de articulación con educación media: en e",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "14392878",
-  "despues": "28785756"
  }
 ]
