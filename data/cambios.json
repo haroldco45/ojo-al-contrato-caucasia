@@ -1,5 +1,75 @@
 [
  {
+  "t": "2026-12-04T08:26:42.181Z",
+  "id": "CO1.PCCNTR.10244749",
+  "ref": "CPS-467-2026",
+  "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN\nADMINISTRATIVA Y TRIBUTARIA DEL IMPUESTO DE ALUMBRADO\nPÚBLICO DEL MUNICIPIO DE CAUCASIA; Y APOYO EN LA\nIMPLEMENTAC",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "nuevo",
+  "despues": "5500000"
+ },
+ {
+  "t": "2026-12-04T08:26:42.181Z",
+  "id": "CO1.PCCNTR.10235713",
+  "ref": "MC-107-2026",
+  "objeto": "SUMINISTRO DE ELEMENTOS; INSUMOS Y MATERIALES NECESARIOS PARA GARANTIZAR EL FUNCIONAMIENTO; OPERATIVIDAD Y ATENCIÓN INTEGRAL DE LAS PERSONAS TRASLADADAS AL CENT",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "nuevo",
+  "despues": "49000000"
+ },
+ {
+  "t": "2026-12-04T08:26:42.181Z",
+  "id": "CO1.PCCNTR.9516733",
+  "ref": "CO1.PCCNTR.9516733",
+  "objeto": "5_9501_484 CONTRATAR EL SUMINISTRO DE MATERIALES DE FERRETERÍA Y CONSTRUCCIÓN PARA EL COMPLEJO TECNOLÓGICO PARA LA GESTIÓN AGROEMPRESARIAL",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "pago",
+  "antes": "42646322.09",
+  "despues": "59972277.03"
+ },
+ {
+  "t": "2026-12-04T08:26:42.181Z",
+  "id": "CO1.PCCNTR.7694492",
+  "ref": "CO1.PCCNTR.7694492",
+  "objeto": "No definido",
+  "entidad": "ESTABLECIMIENTO PENITENCIARIO DE MEDIANA SEGURIDAD Y CARCELARIO DE CAUCASIA",
+  "tipo": "pago",
+  "antes": "0",
+  "despues": "3000000"
+ },
+ {
+  "t": "2026-12-04T08:26:42.181Z",
+  "id": "CO1.PCCNTR.9551941",
+  "ref": "CO1.PCCNTR.9551941",
+  "objeto": "5_9501_489 COMPRA DE ESTIBAS ANTIDERRAMES; BIDONES PLÁSTICOS Y ESTANTERÍAS; PARA EL ADECUADO ALMACENAMIENTO DE SUSTANCIAS QUÍMICAS Y/O RESIDUOS PELIGROSOS; COMO",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "cerrado"
+ },
+ {
+  "t": "2026-12-04T08:26:42.181Z",
+  "id": "CO1.PCCNTR.9492534",
+  "ref": "CO1.PCCNTR.9492534",
+  "objeto": "5_9501_469 SUMINISTRO DE MATERIALES DE FORMACIÓN PROFESIONAL PARA LOS DIFERENTES PROGRAMAS DE LA ESPECIALIDAD ELECTRICIDAD DEL COMPLEJO TECNOLÓGICO PARA LA GEST",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "cerrado"
+ },
+ {
+  "t": "2026-12-04T08:26:42.181Z",
+  "id": "CO1.PCCNTR.9454805",
+  "ref": "CO1.PCCNTR.9454805",
+  "objeto": "5_9501_472 SUMINISTRO DE MATERIALES DE FORMACIÓN PROFESIONAL PARA LOS DIFERENTES PROGRAMAS DE LA ESPECIALIDAD SISTEMAS DEL COMPLEJO TECNOLÓGICO PARA LA GESTIÓN ",
+  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
+  "tipo": "cerrado"
+ },
+ {
+  "t": "2026-12-04T08:26:42.181Z",
+  "id": "CO1.PCCNTR.8629946",
+  "ref": "CO1.PCCNTR.8629946",
+  "objeto": "No definido",
+  "entidad": "ESTABLECIMIENTO PENITENCIARIO DE MEDIANA SEGURIDAD Y CARCELARIO DE CAUCASIA",
+  "tipo": "cerrado"
+ },
+ {
   "t": "2026-12-03T13:39:28.197Z",
   "id": "CO1.PCCNTR.10228692",
   "ref": "CPS-465-2026",
@@ -2842,85 +2912,5 @@
   "tipo": "pago",
   "antes": "0",
   "despues": "29214565"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9002813",
-  "ref": "PSP-ANT-CTPGA-088-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de\nformación titulada y/o complementaria; en la modalidad presencial en los\nprogramas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "14054574",
-  "despues": "28267065"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9002520",
-  "ref": "PSP-ANT-CTPGA-090-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial y/o virtual en los progra",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "33952061"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9001305",
-  "ref": "PSP-ANT-CTPGA-086-2026",
-  "objeto": "Prestar servicios profesionales y/o de apoyo a la gestión; en la planeación y\nejecución de la formación; así como la evaluación de los resultados de\naprendizaje",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "14054574",
-  "despues": "28267065"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9056320",
-  "ref": "PSP-ANT-CTPGA-103-2026",
-  "objeto": "Prestar servicios personales de carácter temporal como instructor de formación titulada y/o complementaria; en la modalidad presencial en los programas de forma",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "0",
-  "despues": "38689559"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9008378",
-  "ref": "PSP-ANT-CTPGA-094-2026",
-  "objeto": "5_9501_28 PRESTAR SERVICIOS DE APOYO A LA GESTIÓN EN EL DESARROLLO DE LAS ACTIVIDADES DE EVALUACIÓN DE COMPETENCIAS LABORALES EN LAS ÁREAS CLAVES DE GESTIÓN ADM",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "7689000",
-  "despues": "10252000"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9062559",
-  "ref": "CPS-014-2026",
-  "objeto": "PRESTACION DE SERVICIOS DE APOYO A LA GESTION PARA BRINDAR ACOMPAÑAMIENTO TECNICO Y ADMINISTRATIVO A LA SUPERVISION; MONITOREO; CONTROL Y SEGUIMIENTO DE LA EJEC",
-  "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
-  "tipo": "pago",
-  "antes": "18150000",
-  "despues": "34650000"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9055348",
-  "ref": "CPS-013-2026",
-  "objeto": "PRESTACION DE SERVICIOS DE APOYO A LA GESTION COMO AUXILIAR EN CONTABILIDAD Y FINANZAS EN LA REGIÓN DE PLANEACION Y GESTION DEL BAJO CAUCA RPG-BC",
-  "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
-  "tipo": "pago",
-  "antes": "17167000",
-  "despues": "22167000"
- },
- {
-  "t": "2026-11-06T22:33:46.988Z",
-  "id": "CO1.PCCNTR.9007722",
-  "ref": "PSP-ANT-CTPGA-093-2026",
-  "objeto": "5_9501_32 PRESTAR SERVICIOS DE APOYO A LA GESTIÓN PARA APOYAR EN EL DESARROLLO DE LAS ACTIVIDADES DE EVALUACIÓN DE COMPETENCIAS LABORALES EN EL ÁREA CLAVE DE SE",
-  "entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo CTPGA",
-  "tipo": "pago",
-  "antes": "9354000",
-  "despues": "12472000"
  }
 ]
