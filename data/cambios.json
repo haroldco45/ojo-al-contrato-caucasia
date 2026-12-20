@@ -1,5 +1,25 @@
 [
  {
+  "t": "2026-12-20T01:14:34.183Z",
+  "id": "CO1.PCCNTR.10254337",
+  "ref": "CI-016-2026",
+  "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN\nREPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA\nDE RECURSOS PARA OPTIMIZACIÓN DE REDES DE\nACUEDUCTO Y ALCANTARILLADO EN E",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "prorroga",
+  "antes": "0",
+  "despues": "58"
+ },
+ {
+  "t": "2026-12-20T01:14:34.183Z",
+  "id": "CO1.PCCNTR.10254337",
+  "ref": "CI-016-2026",
+  "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN\nREPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA\nDE RECURSOS PARA OPTIMIZACIÓN DE REDES DE\nACUEDUCTO Y ALCANTARILLADO EN E",
+  "entidad": "ALCALDIA DE CAUCASIA",
+  "tipo": "estado",
+  "antes": "Aprobado",
+  "despues": "Modificado"
+ },
+ {
   "t": "2026-12-18T16:00:20.170Z",
   "id": "CO1.PCCNTR.10294185",
   "ref": "MC-113-2026",
@@ -2889,25 +2909,5 @@
   "entidad": "ALCALDIA DE CAUCASIA",
   "tipo": "nuevo",
   "despues": "48990000"
- },
- {
-  "t": "2026-11-21T15:48:25.639Z",
-  "id": "CO1.PCCNTR.10069263",
-  "ref": "CPS-442-2026",
-  "objeto": "PRESTACION DE SERVICIOS DE APOYO A LAS ACTIVIDADES QUE PROMUEVEN EL DESARROLLO EMPRESARIAL AGROPECUARIO Y COMERCIAL FERIA GANADERA CAUCASIA 2026",
-  "entidad": "ALCALDIA DE CAUCASIA",
-  "tipo": "estado",
-  "antes": "Aprobado",
-  "despues": "En ejecución"
- },
- {
-  "t": "2026-11-21T15:48:25.639Z",
-  "id": "CO1.PCCNTR.10038289",
-  "ref": "SA-024-2026",
-  "objeto": "PRESTAR LOS SERVICIOS PROFESIONALES DE\nOPTOMETRÍA PARA LA REALIZACIÓN DE HASTA 1.000 VALORACIONES\nINTEGRALES; QUE COMPRENDAN EL INGRESO DEL PACIENTE; ANAMNESIS;",
-  "entidad": "ALCALDIA DE CAUCASIA",
-  "tipo": "estado",
-  "antes": "Aprobado",
-  "despues": "En ejecución"
  }
 ]
